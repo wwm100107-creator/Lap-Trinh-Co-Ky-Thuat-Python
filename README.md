@@ -1,3 +1,15 @@
+# Interactive Engineering Mechanics (Python) Learning Platform — HCMUT
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-2563eb?style=flat-square)](LICENSE)
+[![Curriculum: Python + NumPy + Tkinter](https://img.shields.io/badge/Curriculum-Python_%2B_NumPy_%2B_Tkinter-3776ab?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
+[![Platform: Static JS / HTML5](https://img.shields.io/badge/Platform-Static_JS_%2F_HTML5-f7df1e?style=flat-square&logo=javascript&logoColor=black)](https://github.com/wwm100107-creator/Lap-Trinh-Co-Ky-Thuat-Python)
+[![HCMUT: Engineering Mechanics](https://img.shields.io/badge/HCMUT-Engineering_Mechanics-0369a1?style=flat-square)](https://github.com/wwm100107-creator/Lap-Trinh-Co-Ky-Thuat-Python)
+[![Last Commit](https://img.shields.io/github/last-commit/wwm100107-creator/Lap-Trinh-Co-Ky-Thuat-Python?style=flat-square&color=0f766e)](https://github.com/wwm100107-creator/Lap-Trinh-Co-Ky-Thuat-Python/commits/main)
+
+> **English Summary:** An offline-first, interactive web learning platform designed for **Engineering Mechanics (Python)** students at Ho Chi Minh City University of Technology (**HCMUT**). Covering Chapters 0 through 8—from core Python data structures and OOP geometry to NumPy numerical linear algebra, Matplotlib scientific visualization, and Tkinter GUI development—it integrates Mermaid algorithm flowcharts, a comprehensive graded practice exercise bank, interactive quizzes with detailed explanations, quick cheatsheets, and automatic browser `localStorage` progress tracking.
+
+---
+
 # HỆ THỐNG HỌC TẬP TƯƠNG TÁC: LẬP TRÌNH CƠ KỸ THUẬT (PYTHON)
 **Bộ môn Cơ Kỹ Thuật — Trường Đại học Bách Khoa TP.HCM (HCMUT)**
 
